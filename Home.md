@@ -9,6 +9,7 @@ Currently we are working on implement the system on a powerful desktop computer 
 
 ## Project organization
 Lahiru Gunathilake - Object detection and image processing
+
 Bhanuka Dissanayake - Machine learning and Software implementation
 
 ## Work breakdown
