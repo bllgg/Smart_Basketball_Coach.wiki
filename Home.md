@@ -14,15 +14,15 @@ Bhanuka Dissanayake - Machine learning and Software implementation
 
 ## Work breakdown
 Camera setup
+
 Object detection
+
 Machine learning algorithms
+
 GUI development
+
 Testing
 
 ## Further development
 Attach sensors to player for capture his/her movement in better accuracy.
 Implement the system in proper manner by improving the prototype.
-
-## Team members
-
-
